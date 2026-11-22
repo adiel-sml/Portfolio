@@ -125,8 +125,8 @@ P = [
  dict(slug='gaming-clips-factory', nom='Gaming Clips|Factory.', categorie='Automatisation · Clips gaming',
   accroche="Un stream de trois heures, dix clips verticaux prêts à publier.",
   intro="Repérer les meilleurs moments d'un stream, les recadrer en vertical et les sous-titrer prend des heures. GamingClips Factory le fait automatiquement, à partir de vidéos dont on détient les droits, et produit des clips prêts pour TikTok, Shorts et Reels.",
-  tags=['Vidéo', 'IA', 'Pipeline'], statut="Phase 1 livrée · Phase 2 en grande partie livrée",
-  visuel=('pipeline', ['Import', 'Transcription', 'Scoring des moments', 'Cadrage 9:16', 'Sous-titres et hook', 'Contrôle qualité', 'Export'], None, 'De la vidéo au clip'),
+  tags=['Vidéo', 'IA', 'Pipeline'], statut="Application en ligne · Phase 2 en grande partie livrée",
+  visuel=('tel', '/assets/apercus/gcf-1.webp', "Tableau de bord de GamingClips Factory", 'Tableau de bord · GamingClips Factory'),
   contexte=("Les meilleurs moments sont noyés dans des heures de vidéo.",
    ["Un créateur gaming produit des heures de stream. Les moments qui feraient un bon clip, une action folle, un fou rire, une surprise, ne durent que quelques secondes.",
     "Les retrouver, les recadrer en vertical, ajouter des sous-titres, un hook et des hashtags demande un travail de montage répétitif pour chaque clip."]),
@@ -146,7 +146,7 @@ P = [
    ["L'interface Next.js permet d'importer une vidéo, de parcourir les moments détectés et d'ajuster chaque clip.",
     "Tout se règle sans toucher au code : durées, poids du scoring, presets de sous-titres et jeux reconnus sont dans des fichiers de configuration. Docker Compose lance l'ensemble, avec un déploiement prévu sur Vercel et Railway."]),
   techno=['Python', 'FastAPI', 'SQLModel', 'FFmpeg', 'OpenCV', 'faster-whisper', 'Claude API', 'Next.js', 'TypeScript', 'Docker'],
-  ecrans=None, videos=None,
+  ecrans=('gcf', 4), videos=None,
   idee=("Laisser la machine", "chercher les moments", "et garder le dernier mot."), idee_txt="GamingClips Factory illustre une approche pragmatique de l'IA : des règles explicables et testées d'abord, un modèle de langage seulement là où il fait la différence.", liens=[('Voir le code', 'https://github.com/adiel-sml/gaming-clips-factory')]),
 
  dict(slug='ca-joue', nom='Ça joue.', categorie='Application installable · Jeux de soirée',
@@ -305,7 +305,7 @@ COURT = {'flashdevis': "Devis dictés sur le chantier, signés sur le téléphon
   'gaming-clips-factory': "Des streams gaming transformés automatiquement en clips verticaux sous-titrés.",
   'ca-joue': "Vingt-trois jeux de soirée sur un seul téléphone, hors ligne.", 'lab-devops': "Terraform, Ansible, Kubernetes et Argo CD sur des VM locales."}
 VIGNETTE = {'flashdevis': '/assets/apercus/flashdevis-1.webp', 'gowithme': '/assets/apercus/gowithme-1.webp', 'splitease': '/assets/apercus/splitease-1.webp',
-  'doodle-video': '/assets/videos/ep74.jpg', 'ca-joue': '/assets/apercus/cajoue-1.webp', 'lab-devops': None, 'gaming-clips-factory': None}
+  'doodle-video': '/assets/videos/ep74.jpg', 'ca-joue': '/assets/apercus/cajoue-1.webp', 'lab-devops': None, 'gaming-clips-factory': '/assets/apercus/gcf-1.webp'}
 VIDE = {'lab-devops': 'IaC<br>K8s<br>GitOps', 'gaming-clips-factory': '9:16<br>Clips<br>Auto'}
 
 def liste():
