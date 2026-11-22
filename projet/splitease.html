@@ -4,36 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SplitEase · Adiel Sanga</title>
-<meta name="description" content="SplitEase, side project d'Adiel Sanga.">
+<meta name="description" content="SplitEase : Les comptes entre amis, sans calculs ni malaise. En voyage ou en colocation, les dépenses s&#x27;accumulent et personne ne sait qui doit quoi. SplitEase garde la trace de chaque dépense et calcu">
 <meta property="og:title" content="SplitEase · Adiel Sanga">
-<meta property="og:description" content="Applications web et mobiles, API, CI/CD, conteneurs, cloud et supervision.">
-<meta property="og:image" content="assets/adiel-sanga.jpg?v=3">
+<meta property="og:description" content="SplitEase : Les comptes entre amis, sans calculs ni malaise. En voyage ou en colocation, les dépenses s&#x27;accumulent et personne ne sait qui doit quoi. SplitEase garde la trace de chaque dépense et calcu">
+<meta property="og:image" content="/assets/adiel-sanga.jpg?v=3">
 <script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>
+<body class="page-projet">
 <header class="nav">
   <a class="logo" href="/">Adiel Sanga</a>
   <nav><a href="/a-propos">À propos</a><a href="/experiences">Expériences</a><a href="/projets" aria-current="page">Projets</a><button type="button" class="theme" aria-label="Changer de thème"><svg class="soleil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="lune" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></nav>
 </header>
-<main>
-  <section class="section detail">
-    <a class="retour" href="/">← Retour à l'accueil</a>
-    <article class="card seul big c-teal">
-        <div class="card-head"><span class="emoji-dot">S</span><h3>SplitEase</h3></div>
-        <p>Une application installable (PWA) pour partager les dépenses entre amis, en voyage ou en colocation.</p>
-        <ul class="points"><li>Simplification des dettes par graphe : le moins de remboursements possible</li><li>Authentification, base PostgreSQL et synchronisation en temps réel avec Supabase</li><li>Mode hors ligne, export CSV, partage de groupe par lien</li><li>Mobile first, thème clair ou sombre, accessibilité WCAG AA</li></ul>
-        <ul class="chips"><li>React 18</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Tailwind</li><li>PWA</li></ul>
-        
-      </article>
-    <h3 class="sous">Aperçu de l'application</h3><div class="ecrans"><figure class="telephone"><img src="/assets/apercus/splitease-1.webp" alt="SplitEase, écran 1" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-2.webp" alt="SplitEase, écran 2" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-3.webp" alt="SplitEase, écran 3" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-4.webp" alt="SplitEase, écran 4" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-5.webp" alt="SplitEase, écran 5" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-6.webp" alt="SplitEase, écran 6" loading="lazy" width="540" height="1169"></figure></div>
-    <nav class="pager"><a class="suiv" href="/projet/lab-devops">Projet suivant : Lab DevOps →</a></nav>
-  </section>
+<main class="pj">
+  <section class="pj-hero"><div class="pj-wrap pj-hero-grille">
+    <div>
+      <a class="retour" href="/projets">← Tous les projets</a>
+      <p class="pj-eyebrow">Application web installable · Finances entre amis</p>
+      <h1 class="pj-titre">Split<br><em>Ease.</em></h1>
+      <p class="pj-accroche">Les comptes entre amis, sans calculs ni malaise.</p>
+      <p class="pj-intro">En voyage ou en colocation, les dépenses s&#x27;accumulent et personne ne sait qui doit quoi. SplitEase garde la trace de chaque dépense et calcule le moins de remboursements possible.</p>
+      <ul class="pj-tags"><li>PWA</li><li>Temps réel</li><li>Accessibilité</li></ul>
+      <p class="pj-statut">Application en ligne</p>
+    </div>
+    <figure class="pj-visuel"><figcaption>Application installable · SplitEase</figcaption><div class="telephone"><img src="/assets/apercus/splitease-1.webp" alt="Écran de SplitEase" width="540" height="1169"></div></figure>
+  </div></section>
+  <section class="pj-bloc"><div class="pj-wrap pj-deux"><div><p class="pj-eyebrow">01 / Le contexte</p><h2>Qui doit combien à qui ?</h2></div><div class="pj-texte"><p class=lead>Après un week-end à plusieurs, chacun a payé quelque chose : l&#x27;essence, les courses, le logement. Refaire les comptes prend du temps et crée des tensions.</p><p>Les tableurs partagés se perdent, et les remboursements croisés se multiplient.</p></div></div></section>
+  <section class="pj-bloc bande"><div class="pj-wrap pj-deux"><div><p class="pj-eyebrow">02 / L'approche</p><h2>Le moins de virements possible.</h2></div><div class="pj-texte"><p class="lead">L&#x27;application ne se contente pas d&#x27;additionner : elle simplifie les dettes pour que chacun fasse le minimum de remboursements.</p><p>Elle doit marcher partout, même sans réseau en voyage, et s&#x27;installer comme une vraie application.</p><p>Mobile d&#x27;abord, avec un thème clair ou sombre et une accessibilité WCAG AA.</p></div></div></section>
+  <section class="pj-bloc"><div class="pj-wrap"><p class="pj-eyebrow">03 / La solution</p><h2 class="pj-h2-seul">Tout ce qu&#x27;il faut pour partager les frais.</h2><div class="pj-points"><div class="pj-point"><span>01</span><h3>Groupes partagés</h3><p>Un groupe par voyage ou colocation, partagé par un simple lien.</p></div><div class="pj-point"><span>02</span><h3>Simplification des dettes</h3><p>Un algorithme de graphe réduit le nombre de remboursements nécessaires.</p></div><div class="pj-point"><span>03</span><h3>Temps réel</h3><p>Les dépenses ajoutées apparaissent instantanément chez tous les membres.</p></div><div class="pj-point"><span>04</span><h3>Hors ligne</h3><p>Les dépenses saisies sans réseau se synchronisent au retour de la connexion.</p></div><div class="pj-point"><span>05</span><h3>Export CSV</h3><p>Les comptes du groupe s&#x27;exportent pour être archivés ou analysés.</p></div><div class="pj-point"><span>06</span><h3>Accessible</h3><p>Navigation au clavier, contrastes vérifiés, thème clair ou sombre.</p></div></div></div></section>
+  <section class="pj-bloc bande"><div class="pj-wrap pj-deux"><div><p class="pj-eyebrow">04 / Réalisation</p><h2>Une PWA légère adossée à Supabase.</h2></div><div class="pj-texte"><p class="lead">L&#x27;interface est écrite en React et TypeScript, l&#x27;authentification, la base et la synchronisation reposent sur Supabase.</p><p>Les données vivent dans PostgreSQL, avec une synchronisation en temps réel entre les membres d&#x27;un groupe.</p><p>L&#x27;application s&#x27;installe sur l&#x27;écran d&#x27;accueil et fonctionne hors ligne grâce au service worker.</p><p class="pj-eyebrow pj-tech-titre">Technologies</p><ul class="pj-tags"><li>React 18</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Tailwind</li><li>PWA</li></ul></div></div></section>
+  <section class="pj-bloc"><div class="pj-wrap"><p class="pj-eyebrow">Écrans</p><div class="ecrans pj-ecrans"><figure class="telephone"><img src="/assets/apercus/splitease-1.webp" alt="Split|Ease, écran 1" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-2.webp" alt="Split|Ease, écran 2" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-3.webp" alt="Split|Ease, écran 3" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-4.webp" alt="Split|Ease, écran 4" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-5.webp" alt="Split|Ease, écran 5" loading="lazy" width="540" height="1169"></figure><figure class="telephone"><img src="/assets/apercus/splitease-6.webp" alt="Split|Ease, écran 6" loading="lazy" width="540" height="1169"></figure></div></div></section>
+  <section class="pj-bloc pj-fin"><div class="pj-wrap">
+    <p class="pj-eyebrow">L'idée derrière le projet</p>
+    <h2 class="pj-idee">Enlever le malaise<br>des comptes entre amis<br><em>en un seul écran.</em></h2>
+    <p class="pj-intro">SplitEase montre qu&#x27;un bon algorithme peut se cacher derrière une interface très simple.</p>
+    <div class="cta center"><a class="btn" href="https://split-ease-v2.vercel.app" target="_blank" rel="noopener">Ouvrir SplitEase →</a><a class="btn ghost" href="/projet/doodle-video">Projet suivant : Doodle Video →</a></div>
+  </div></section>
 </main>
 <footer class="pied">
   <div class="pied-cols">
@@ -42,7 +53,6 @@
   </div>
   <p>© <span id="annee">2026</span> Adiel Sanga</p>
 </footer>
-
 <script>document.getElementById('annee').textContent = new Date().getFullYear();</script>
 <script>document.querySelector('.theme').addEventListener('click', () => {
   const sombre = matchMedia('(prefers-color-scheme: dark)').matches, actuel = document.documentElement.dataset.theme || (sombre ? 'dark' : 'light');
