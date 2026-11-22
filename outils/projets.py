@@ -122,6 +122,33 @@ P = [
   ecrans=None, videos=[('ep74', 'La batterie', 'histoire 3D'), ('ep59', 'Vendredi 13', 'comédie 2D'), ('ep58', "Tu l'as vu ?", 'énigme 2D')],
   idee=("Garder la main", "sur l'histoire", "et automatiser le reste."), idee_txt="Doodle Video illustre une démarche d'outillage : transformer un travail répétitif en pipeline contrôlé, mesurable et reproductible.", liens=[]),
 
+ dict(slug='gaming-clips-factory', nom='Gaming Clips|Factory.', categorie='Automatisation · Clips gaming',
+  accroche="Un stream de trois heures, dix clips verticaux prêts à publier.",
+  intro="Repérer les meilleurs moments d'un stream, les recadrer en vertical et les sous-titrer prend des heures. GamingClips Factory le fait automatiquement, à partir de vidéos dont on détient les droits, et produit des clips prêts pour TikTok, Shorts et Reels.",
+  tags=['Vidéo', 'IA', 'Pipeline'], statut="Phase 1 livrée · Phase 2 en grande partie livrée",
+  visuel=('pipeline', ['Import', 'Transcription', 'Scoring des moments', 'Cadrage 9:16', 'Sous-titres et hook', 'Contrôle qualité', 'Export'], None, 'De la vidéo au clip'),
+  contexte=("Les meilleurs moments sont noyés dans des heures de vidéo.",
+   ["Un créateur gaming produit des heures de stream. Les moments qui feraient un bon clip, une action folle, un fou rire, une surprise, ne durent que quelques secondes.",
+    "Les retrouver, les recadrer en vertical, ajouter des sous-titres, un hook et des hashtags demande un travail de montage répétitif pour chaque clip."]),
+  approche=("Hybride, pas « tout IA ».",
+   "Le traitement lourd passe par FFmpeg, OpenCV et Whisper, le choix des moments par des règles explicables. Le LLM reste optionnel et n'intervient que là où il apporte de la valeur.",
+   ["Chaque étape coûteuse est mise en cache : une analyse interrompue reprend là où elle s'était arrêtée.",
+    "Le cadre légal fait partie du produit : confirmation des droits à l'import, domaines autorisés, aucun contournement de protection et aucune publication automatique."]),
+  solution=("Un studio de clips de bout en bout.", [
+   ('Détection des moments', "Scoring de l'audio, de l'image et de la transcription : surprise, action, émotion, humour, avec un contexte avant et après."),
+   ('Transcription', "faster-whisper avec mots horodatés, sur processeur ou carte graphique."),
+   ('Cadrage 9:16', "Suivi du visage et six stratégies de cadrage : gameplay, streamer, écran partagé, webcam, suivi, fond flou."),
+   ('Sous-titres et hook', "Presets de sous-titres animés, mot surligné, hook tiré du contenu réel du clip."),
+   ('Titres et hashtags', "Titres, descriptions et hashtags adaptés au jeu détecté."),
+   ('Contrôle et export', "Contrôle qualité, variantes de clips, export MP4, SRT et metadata.json.")]),
+  realisation=("Une API, un worker, une CLI et une interface web.",
+   "Le backend Python expose une API FastAPI et une CLI Typer ; une file de tâches persistée en base fait tourner les traitements, avec reprise après erreur.",
+   ["L'interface Next.js permet d'importer une vidéo, de parcourir les moments détectés et d'ajuster chaque clip.",
+    "Tout se règle sans toucher au code : durées, poids du scoring, presets de sous-titres et jeux reconnus sont dans des fichiers de configuration. Docker Compose lance l'ensemble, avec un déploiement prévu sur Vercel et Railway."]),
+  techno=['Python', 'FastAPI', 'SQLModel', 'FFmpeg', 'OpenCV', 'faster-whisper', 'Claude API', 'Next.js', 'TypeScript', 'Docker'],
+  ecrans=None, videos=None,
+  idee=("Laisser la machine", "chercher les moments", "et garder le dernier mot."), idee_txt="GamingClips Factory illustre une approche pragmatique de l'IA : des règles explicables et testées d'abord, un modèle de langage seulement là où il fait la différence.", liens=[('Voir le code', 'https://github.com/adiel-sml/gaming-clips-factory')]),
+
  dict(slug='ca-joue', nom='Ça joue.', categorie='Application installable · Jeux de soirée',
   accroche="Vingt-trois jeux de soirée dans un seul téléphone.",
   intro="Un téléphone qu'on se passe autour de la table, et la soirée démarre. Ça joue rassemble Mimes, Time's Up, Undercover, Loup-garou, Quiz et des jeux pour les couples. Gratuit, sans compte, sans publicité.",
@@ -172,7 +199,7 @@ P = [
   idee=("Tester ici", "pour ne jamais improviser", "en production."), idee_txt="Ce lab illustre ma façon de travailler en DevOps : reproductible, versionné et vérifié avant d'arriver chez l'utilisateur.", liens=[]),
 ]
 
-NOMS = {'flashdevis': 'FlashDevis', 'gowithme': 'GoWithMe', 'splitease': 'SplitEase', 'doodle-video': 'Doodle Video', 'lab-devops': 'Lab DevOps', 'ca-joue': 'Ça joue'}
+NOMS = {'flashdevis': 'FlashDevis', 'gowithme': 'GoWithMe', 'splitease': 'SplitEase', 'doodle-video': 'Doodle Video', 'lab-devops': 'Lab DevOps', 'ca-joue': 'Ça joue', 'gaming-clips-factory': 'GamingClips Factory'}
 
 def titre_html(nom):
     debut, _, fin = nom.rpartition('|') if '|' in nom else nom.rpartition(' ')
@@ -275,15 +302,17 @@ GABARIT = '''<!doctype html>
 
 COURT = {'flashdevis': "Devis dictés sur le chantier, signés sur le téléphone du client.", 'gowithme': "Colivraison entre l'Afrique et l'Europe, paiement séquestré et identité vérifiée.",
   'splitease': "Les comptes entre amis, avec le moins de remboursements possible.", 'doodle-video': "Plugin Claude Code qui produit seul des vidéos animées en 2D et en 3D.",
+  'gaming-clips-factory': "Des streams gaming transformés automatiquement en clips verticaux sous-titrés.",
   'ca-joue': "Vingt-trois jeux de soirée sur un seul téléphone, hors ligne.", 'lab-devops': "Terraform, Ansible, Kubernetes et Argo CD sur des VM locales."}
 VIGNETTE = {'flashdevis': '/assets/apercus/flashdevis-1.webp', 'gowithme': '/assets/apercus/gowithme-1.webp', 'splitease': '/assets/apercus/splitease-1.webp',
-  'doodle-video': '/assets/videos/ep74.jpg', 'ca-joue': '/assets/apercus/cajoue-1.webp', 'lab-devops': None}
+  'doodle-video': '/assets/videos/ep74.jpg', 'ca-joue': '/assets/apercus/cajoue-1.webp', 'lab-devops': None, 'gaming-clips-factory': None}
+VIDE = {'lab-devops': 'IaC<br>K8s<br>GitOps', 'gaming-clips-factory': '9:16<br>Clips<br>Auto'}
 
 def liste():
     lignes = ''
     for i, p in enumerate(P):
         v = VIGNETTE[p['slug']]
-        img = f'<img src="{v}" alt="" loading="lazy" width="540" height="1169">' if v else '<span class="pj-vide">IaC<br>K8s<br>GitOps</span>'
+        img = f'<img src="{v}" alt="" loading="lazy" width="540" height="1169">' if v else f'<span class="pj-vide">{VIDE[p["slug"]]}</span>'
         lignes += (f'<li><a href="/projet/{p['slug']}"><span class="pj-num">{i + 1:02d}</span><span class="pj-ligne-txt"><span class="pj-eyebrow">{e(p['categorie'])}</span>'
                    f'<span class="pj-ligne-titre">{e(NOMS[p['slug']])}</span><span class="pj-ligne-desc">{e(COURT[p['slug']])}</span><span class="pj-ligne-voir">Voir le projet →</span></span><span class="pj-vignette">{img}</span></a></li>')
     corps = f'''<main class="pj">
