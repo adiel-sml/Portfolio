@@ -36,7 +36,7 @@ P = [
   ecrans=('flashdevis', 4), videos=None,
   idee=("Partir du chantier", "pour concevoir un outil", "qu'on ouvre d'une main."),
   idee_txt="FlashDevis est né d'échanges avec des artisans : chaque écran a été simplifié jusqu'à pouvoir être utilisé entre deux interventions, sans formation.",
-  liens=[('Ouvrir FlashDevis', 'https://flashdevis-one.vercel.app')]),
+  liens=[('Ouvrir FlashDevis', 'https://flashdevis.opsvera.fr')]),
 
  dict(slug='gowithme', nom='GoWith|Me.', categorie='Marketplace mobile · Colivraison',
   accroche="Envoyer un colis avec quelqu'un qui part déjà.",
@@ -93,7 +93,7 @@ P = [
   techno=['React 18', 'TypeScript', 'Supabase', 'PostgreSQL', 'Tailwind', 'PWA'],
   ecrans=('splitease', 6), videos=None,
   idee=("Enlever le malaise", "des comptes entre amis", "en un seul écran."), idee_txt="SplitEase montre qu'un bon algorithme peut se cacher derrière une interface très simple.",
-  liens=[('Ouvrir SplitEase', 'https://split-ease-v2.vercel.app')]),
+  liens=[('Ouvrir SplitEase', 'https://splitease.opsvera.fr')]),
 
  dict(slug='doodle-video', nom='Doodle Video.', categorie='Automatisation · Production vidéo',
   accroche="Du script à la vidéo publiée, sans montage à la main.",
@@ -150,8 +150,8 @@ P = [
   idee=("Laisser la machine", "chercher les moments", "et garder le dernier mot."), idee_txt="GamingClips Factory illustre une approche pragmatique de l'IA : des règles explicables et testées d'abord, un modèle de langage seulement là où il fait la différence.", liens=[('Voir le code', 'https://github.com/adiel-sml/gaming-clips-factory')]),
 
  dict(slug='ca-joue', nom='Ça joue.', categorie='Application installable · Jeux de soirée',
-  accroche="Vingt-trois jeux de soirée dans un seul téléphone.",
-  intro="Un téléphone qu'on se passe autour de la table, et la soirée démarre. Ça joue rassemble Mimes, Time's Up, Undercover, Loup-garou, Quiz et des jeux pour les couples. Gratuit, sans compte, sans publicité.",
+  accroche="Quinze jeux de soirée dans un seul téléphone.",
+  intro="Un téléphone qu'on se passe autour de la table, et la soirée démarre. Ça joue rassemble Mimes, Time's Up, Undercover, Loup-garou, Action ou Vérité, des jeux pour les couples et trois jeux solo. Gratuit, sans compte, sans publicité.",
   tags=['PWA', 'Hors ligne', 'Jeux'], statut="Application gratuite · Hors ligne",
   visuel=('tel', '/assets/apercus/cajoue-1.webp', "Écran d'accueil de Ça joue", 'Application installable · Ça joue'),
   contexte=("Une soirée, dix applis, des publicités partout.",
@@ -162,17 +162,18 @@ P = [
    ["Le contenu est volumineux pour ne jamais tourner en rond : 2 250 questions de quiz, des centaines de mots et de cartes par jeu.",
     "Le Loup-garou a même un meneur vocal, pour que tout le monde puisse jouer."]),
   solution=("Des jeux pour chaque type de soirée.", [
-   ('En équipes', "Mimes, Mot interdit, Time's Up, Quiz, Ordre de grandeur."),
-   ('Tous ensemble', "Action ou vérité, Je n'ai jamais, Tu préfères, La Bombe et d'autres."),
-   ('Rôles secrets', "Undercover, Loup-garou avec meneur vocal, Le lieu secret."),
-   ('Pour les couples', "Six jeux pensés pour jouer à deux."),
+   ('En équipes', "Faire deviner (Mimes, Mot interdit, Time's Up) et un Quiz de culture générale."),
+   ('Tous ensemble', "Action ou Vérité, Je n'ai jamais, Tu préfères, Le plus susceptible de, La Bombe."),
+   ('Rôles secrets', "Undercover et Loup-garou, avec un meneur vocal pour que tout le monde joue."),
+   ('Pour les couples', "Un jeu de couple trois en un, et un rendez-vous surprise qui donne une mission à chacun."),
+   ('Tout seul', "Mot mystère, mini mots croisés et mots mêlés, avec des points."),
    ('Hors ligne', "Tout le contenu est embarqué : l'application marche sans réseau."),
    ('Tablette et téléphone', "Mise en page élargie sur tablette, en portrait comme en paysage.")]),
   realisation=("Du JavaScript léger, installable partout.",
    "L'application est construite avec Vite, installable comme une PWA et empaquetée avec Capacitor pour les stores.",
    ["Tout le contenu est chargé localement, pour un démarrage instantané et un fonctionnement sans connexion."]),
   techno=['JavaScript', 'Vite', 'PWA', 'Capacitor'], ecrans=('cajoue', 6), videos=None,
-  idee=("Faire disparaître", "l'application", "derrière la soirée."), idee_txt="Ça joue montre qu'un produit grand public réussi est d'abord un produit qui ne gêne jamais.", liens=[]),
+  idee=("Faire disparaître", "l'application", "derrière la soirée."), idee_txt="Ça joue montre qu'un produit grand public réussi est d'abord un produit qui ne gêne jamais.", liens=[('Jouer à Ça joue', 'https://cajoue.opsvera.fr')]),
 
  dict(slug='lab-devops', nom='Lab DevOps.', categorie='Infrastructure · GitOps',
   accroche="Toute la chaîne IaC, Kubernetes et GitOps sur des VM locales.",
@@ -287,7 +288,7 @@ GABARIT = '''<!doctype html>
 <footer class="pied">
   <div class="pied-cols">
     <div><h4>Explorer</h4><a href="/">Accueil</a><a href="/a-propos">À propos</a><a href="/experiences">Expériences</a><a href="/projets">Projets</a></div>
-    <div><h4>Me retrouver</h4><a href="https://github.com/adiel-sml" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/adiel-sanga" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:leolinsanga@gmail.com">E-mail</a></div>
+    <div><h4>Me retrouver</h4><a href="https://github.com/adiel-sml" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/adiel-sanga" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:contact@opsvera.fr">E-mail</a><a href="https://opsvera.fr" target="_blank" rel="noopener">Opsvera</a></div>
   </div>
   <p>© <span id="annee">2026</span> Adiel Sanga</p>
 </footer>
@@ -303,7 +304,7 @@ GABARIT = '''<!doctype html>
 COURT = {'flashdevis': "Devis dictés sur le chantier, signés sur le téléphone du client.", 'gowithme': "Colivraison entre l'Afrique et l'Europe, paiement séquestré et identité vérifiée.",
   'splitease': "Les comptes entre amis, avec le moins de remboursements possible.", 'doodle-video': "Plugin Claude Code qui produit seul des vidéos animées en 2D et en 3D.",
   'gaming-clips-factory': "Des streams gaming transformés automatiquement en clips verticaux sous-titrés.",
-  'ca-joue': "Vingt-trois jeux de soirée sur un seul téléphone, hors ligne.", 'lab-devops': "Terraform, Ansible, Kubernetes et Argo CD sur des VM locales."}
+  'ca-joue': "Quinze jeux de soirée sur un seul téléphone, hors ligne.", 'lab-devops': "Terraform, Ansible, Kubernetes et Argo CD sur des VM locales."}
 VIGNETTE = {'flashdevis': '/assets/apercus/flashdevis-1.webp', 'gowithme': '/assets/apercus/gowithme-1.webp', 'splitease': '/assets/apercus/splitease-1.webp',
   'doodle-video': '/assets/videos/ep74.jpg', 'ca-joue': '/assets/apercus/cajoue-1.webp', 'lab-devops': None, 'gaming-clips-factory': '/assets/apercus/gcf-1.webp'}
 VIDE = {'lab-devops': 'IaC<br>K8s<br>GitOps', 'gaming-clips-factory': '9:16<br>Clips<br>Auto'}
@@ -326,7 +327,7 @@ def liste():
     <p class="pj-eyebrow">On discute ?</p>
     <h2 class="pj-idee">Un poste, une mission,<br><em>un projet à lancer.</em></h2>
     <p class="pj-intro">Applications web et mobiles, API, CI/CD, conteneurs et supervision. Mobilité France entière.</p>
-    <div class="cta center"><a href="mailto:leolinsanga@gmail.com" class="btn">leolinsanga@gmail.com</a><a href="https://github.com/adiel-sml" class="btn ghost" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/adiel-sanga" class="btn ghost" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div class="cta center"><a href="mailto:contact@opsvera.fr" class="btn">contact@opsvera.fr</a><a href="https://github.com/adiel-sml" class="btn ghost" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/adiel-sanga" class="btn ghost" target="_blank" rel="noopener">LinkedIn</a></div>
   </div></section>
 </main>'''
     desc = "Side projects d'Adiel Sanga : " + ', '.join(NOMS[p['slug']] for p in P) + '.'
